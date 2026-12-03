@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="960" viewBox="0 0 640 960" role="img" aria-label="Diseño de Pokédex Evolution">
+<rect width="640" height="960" fill="#F0F1F4"/>
+<text x="35" y="58" fill="#283145" font-size="27" font-family="Arial, sans-serif" font-weight="700">WIREFRAME · estructura</text>
+<text x="35" y="88" fill="#5F677A" font-size="16" font-family="Arial, sans-serif" font-weight="400">Jerarquía, componentes y navegación</text>
+<rect x="108" y="115" width="424" height="780" rx="34" fill="#FFFFFF" stroke="#AAB1C0" stroke-width="2"/>
+<rect x="128" y="145" width="385" height="60" rx="9" fill="#E9EBEF" stroke="#B4BAC4" stroke-width="2"/>
+<text x="148" y="181" fill="#3B455B" font-size="18" font-family="Arial, sans-serif" font-weight="700">MaterialToolbar | Pokédex                 ↻</text>
+<rect x="128" y="223" width="385" height="151" rx="14" fill="#F7F8FA" stroke="#B5BCC9" stroke-width="2"/>
+<text x="148" y="253" fill="#334155" font-size="16" font-family="Arial, sans-serif" font-weight="700">01  BUSCAR</text>
+<rect x="148" y="270" width="345" height="45" rx="7" fill="#FFFFFF" stroke="#A3ABBC" stroke-width="2"/>
+<text x="158" y="299" fill="#596375" font-size="15" font-family="Arial, sans-serif" font-weight="400">TextInputLayout (nombre / número)</text>
+<rect x="148" y="328" width="345" height="32" rx="7" fill="#DDE1E9" stroke="#ADB4C2" stroke-width="2"/>
+<text x="271" y="350" fill="#596375" font-size="14" font-family="Arial, sans-serif" font-weight="400">Buscar</text>
+<rect x="128" y="395" width="385" height="339" rx="14" fill="#F7F8FA" stroke="#B5BCC9" stroke-width="2"/>
+<text x="148" y="427" fill="#334155" font-size="16" font-family="Arial, sans-serif" font-weight="700">02  EXPLORAR</text>
+<text x="148" y="460" fill="#566174" font-size="15" font-family="Arial, sans-serif" font-weight="400">Spinner 1 · Generaciones</text>
+<rect x="148" y="472" width="345" height="49" rx="7" fill="#FFFFFF" stroke="#A3ABBC" stroke-width="2"/>
+<text x="158" y="502" fill="#4B5870" font-size="14" font-family="Arial, sans-serif" font-weight="400">Todas las generaciones     ▼</text>
+<text x="148" y="552" fill="#566174" font-size="15" font-family="Arial, sans-serif" font-weight="400">Spinner 2 · Tipo</text>
+<rect x="148" y="564" width="345" height="49" rx="7" fill="#FFFFFF" stroke="#A3ABBC" stroke-width="2"/>
+<text x="158" y="594" fill="#4B5870" font-size="14" font-family="Arial, sans-serif" font-weight="400">Todos los tipos               ▼</text>
+<text x="148" y="639" fill="#566174" font-size="15" font-family="Arial, sans-serif" font-weight="400">Spinner 3 · Pokémon</text>
+<rect x="148" y="650" width="345" height="49" rx="7" fill="#FFFFFF" stroke="#A3ABBC" stroke-width="2"/>
+<text x="158" y="680" fill="#4B5870" font-size="14" font-family="Arial, sans-serif" font-weight="400">Selecciona un Pokémon     ▼</text>
+<rect x="128" y="753" width="385" height="82" rx="12" fill="#E7E9EF" stroke="#BBC2CF" stroke-width="2"/>
+<text x="147" y="788" fill="#526074" font-size="15" font-family="Arial, sans-serif" font-weight="700">03  ESTADO Y ÚLTIMA ACTUALIZACIÓN</text>
+<text x="147" y="817" fill="#667085" font-size="13" font-family="Arial, sans-serif" font-weight="400">Cantidad / origen / fecha</text>
+</svg>

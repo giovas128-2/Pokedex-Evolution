@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="960" viewBox="0 0 640 960" role="img" aria-label="Diseño de Pokédex Evolution">
+<rect width="640" height="960" fill="#F7F7FB"/>
+<text x="35" y="58" fill="#293249" font-size="26" font-family="Arial, sans-serif" font-weight="700">MOCKUP · Material Design 3</text>
+<text x="35" y="86" fill="#68728C" font-size="16" font-family="Arial, sans-serif" font-weight="400">Propuesta visual · no es captura del emulador</text>
+<rect x="105" y="110" width="430" height="785" rx="38" fill="#FFFFFF" stroke="#CBD0DC" stroke-width="3"/>
+<text x="131" y="162" fill="#293249" font-size="26" font-family="Arial, sans-serif" font-weight="700">Pokédex Evolution</text>
+<text x="131" y="188" fill="#596477" font-size="15" font-family="Arial, sans-serif" font-weight="400">1025 Pokémon en la Pokédex Nacional</text>
+<rect x="130" y="215" width="382" height="111" rx="18" fill="#E6DFF6" stroke="#E1D9F1" stroke-width="1"/>
+<text x="151" y="249" fill="#6A5AA7" font-size="15" font-family="Arial, sans-serif" font-weight="700">DESCUBRE EL MUNDO</text>
+<text x="151" y="282" fill="#293249" font-size="25" font-family="Arial, sans-serif" font-weight="700">¡Explora Pokémon!</text>
+<rect x="130" y="342" width="382" height="148" rx="18" fill="#FFFFFF" stroke="#BEC5D6" stroke-width="1"/>
+<text x="151" y="375" fill="#293249" font-size="16" font-family="Arial, sans-serif" font-weight="700">01 / BUSCAR</text>
+<rect x="151" y="396" width="340" height="51" rx="9" fill="#FFFFFF" stroke="#BEC5D6" stroke-width="2"/>
+<text x="168" y="429" fill="#596477" font-size="16" font-family="Arial, sans-serif" font-weight="400">⌕  Nombre o número</text>
+<rect x="390" y="455" width="101" height="29" rx="14" fill="#6A5AA7" stroke="#6A5AA7" stroke-width="1"/>
+<text x="419" y="476" fill="#FFFFFF" font-size="14" font-family="Arial, sans-serif" font-weight="700">Buscar</text>
+<rect x="130" y="509" width="382" height="251" rx="18" fill="#FFFFFF" stroke="#BEC5D6" stroke-width="1"/>
+<text x="151" y="540" fill="#293249" font-size="16" font-family="Arial, sans-serif" font-weight="700">02 / EXPLORAR</text>
+<text x="151" y="575" fill="#596477" font-size="15" font-family="Arial, sans-serif" font-weight="400">Filtrar por generación</text>
+<rect x="151" y="582" width="340" height="47" rx="8" fill="#FFFFFF" stroke="#BEC5D6" stroke-width="2"/>
+<text x="166" y="612" fill="#293249" font-size="16" font-family="Arial, sans-serif" font-weight="400">1.ª generación · Kanto     ▼</text>
+<text x="151" y="652" fill="#596477" font-size="15" font-family="Arial, sans-serif" font-weight="400">Filtrar por tipo</text>
+<rect x="151" y="661" width="340" height="47" rx="8" fill="#FFFFFF" stroke="#BEC5D6" stroke-width="2"/>
+<text x="166" y="691" fill="#293249" font-size="16" font-family="Arial, sans-serif" font-weight="400">Agua                            ▼</text>
+<rect x="130" y="778" width="382" height="78" rx="14" fill="#E6DFF6" stroke="#E6DFF6" stroke-width="1"/>
+<text x="150" y="808" fill="#6A5AA7" font-size="15" font-family="Arial, sans-serif" font-weight="700">ESTADO DE LA POKÉDEX</text>
+<text x="150" y="834" fill="#293249" font-size="15" font-family="Arial, sans-serif" font-weight="400">32 de 1025 · Datos sincronizados</text>
+</svg>

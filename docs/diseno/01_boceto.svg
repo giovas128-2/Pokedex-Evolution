@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="960" viewBox="0 0 640 960" role="img" aria-label="Diseño de Pokédex Evolution">
+<rect width="640" height="960" fill="#FAFAF8"/>
+<text x="35" y="56" fill="#2B2B2B" font-size="27" font-family="Arial, sans-serif" font-weight="700">BOCETO · idea inicial</text>
+<text x="35" y="90" fill="#555555" font-size="16" font-family="Arial, sans-serif" font-weight="400">Distribución inicial de una Pokédex móvil</text>
+<rect x="106" y="122" width="425" height="770" rx="35" fill="#FFFFFF" stroke="#3F3F3F" stroke-width="4"/>
+<rect x="130" y="153" width="378" height="65" rx="8" fill="#FFFFFF" stroke="#555" stroke-width="2"/>
+<text x="151" y="193" fill="#444" font-size="27" font-family="Arial, sans-serif" font-weight="700">POKÉDEX  ↻</text>
+<rect x="130" y="245" width="378" height="105" rx="12" fill="#FFFFFF" stroke="#777" stroke-width="2"/>
+<text x="151" y="277" fill="#444" font-size="17" font-family="Arial, sans-serif" font-weight="400">Buscar por nombre o número</text>
+<rect x="149" y="292" width="230" height="37" rx="5" fill="#FFFFFF" stroke="#777" stroke-width="2"/>
+<rect x="396" y="292" width="91" height="37" rx="6" fill="#FFFFFF" stroke="#777" stroke-width="2"/>
+<text x="413" y="317" fill="#444" font-size="15" font-family="Arial, sans-serif" font-weight="400">Buscar</text>
+<rect x="130" y="373" width="378" height="274" rx="15" fill="#FFFFFF" stroke="#777" stroke-width="2"/>
+<text x="151" y="408" fill="#444" font-size="23" font-family="Arial, sans-serif" font-weight="700">EXPLORAR</text>
+<text x="151" y="450" fill="#444" font-size="17" font-family="Arial, sans-serif" font-weight="400">Generación</text>
+<rect x="151" y="461" width="335" height="43" rx="5" fill="#FFFFFF" stroke="#999" stroke-width="2"/>
+<text x="151" y="539" fill="#444" font-size="17" font-family="Arial, sans-serif" font-weight="400">Tipo</text>
+<rect x="151" y="551" width="335" height="43" rx="5" fill="#FFFFFF" stroke="#999" stroke-width="2"/>
+<text x="151" y="628" fill="#444" font-size="16" font-family="Arial, sans-serif" font-weight="400">Elegir Pokémon  ▼</text>
+<rect x="130" y="674" width="378" height="110" rx="15" fill="#FFFFFF" stroke="#777" stroke-width="2"/>
+<text x="151" y="711" fill="#444" font-size="19" font-family="Arial, sans-serif" font-weight="700">ESTADO / FECHA</text>
+<text x="151" y="743" fill="#555" font-size="16" font-family="Arial, sans-serif" font-weight="400">Conectado | Caché | Cantidad</text>
+<text x="141" y="838" fill="#555" font-size="15" font-family="Arial, sans-serif" font-weight="400">Créditos · WikiDex</text>
+<path d="M95 227 Q74 245 75 285" stroke="#555" fill="none" stroke-width="2"/>
+<text x="21" y="307" fill="#555" font-size="13" font-family="Arial, sans-serif" font-weight="400">buscador</text>
+</svg>
