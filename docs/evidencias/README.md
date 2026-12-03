@@ -1,5 +1,8 @@
 # Evidencias reales del emulador — Pokédex Evolution
 
+**Alumno:** Hernández Pizano César Giovanni  
+**Asignatura:** Diseño y Desarrollo de Interfaces Móviles · TESOEM
+
 Capturas tomadas durante las pruebas en Android Studio con un emulador Pixel 4.
 
 | Archivo | Evidencia |
@@ -23,7 +26,7 @@ Capturas tomadas durante las pruebas en Android Studio con un emulador Pixel 4.
 ## Pendientes
 
 - Tomar dos capturas comparativas de Material You con diferentes fondos del sistema.
-- Completar nombre y grupo en el documento final.
+- Completar el grupo del alumno en el documento final.
 - Registrar la entrega en el Google Sheet correcto.
 
 **Alcance:** los resultados corresponden a las capturas aportadas. No se interpreta el mockup como ejecución real ni se afirma haber realizado pruebas adicionales.
