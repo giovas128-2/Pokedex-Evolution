@@ -4,7 +4,8 @@
 **Carrera:** Ingeniería en Sistemas Computacionales  
 **Asignatura:** Diseño y Desarrollo de Interfaces Móviles  
 **Trabajo:** Proyecto individual de mejora de la práctica 7 — Spinner Pokédex  
-**Estudiante:** **[COMPLETAR NOMBRE Y GRUPO]**  
+**Estudiante:** **Hernández Pizano César Giovanni**  
+**Grupo:** **Por completar**  
 **Fecha de entrega:** 17 de diciembre de 2026  
 **Repositorio:** https://github.com/giovas128-2/Pokedex-Evolution  
 **Proyecto de referencia:** https://github.com/mokosoft/P_Spinner_pokedex — material del profesor Gustavo Moisés Romero González.
