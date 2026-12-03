@@ -1,3 +1,60 @@
+# Pokédex Evolution — Proyecto individual (Android Studio)
+
+**Desarrollo de Interfaces Móviles · TESOEM · Java + XML · Material Design 3 / Material You**
+
+> **Estudiante:** [COMPLETAR NOMBRE COMPLETO Y GRUPO]  
+> **Fecha límite de entrega:** 17 de diciembre de 2026  
+> **Origen:** adaptación de la [práctica 7 del profesor Gustavo Moisés Romero González](https://github.com/mokosoft/P_Spinner_pokedex).  
+> El material didáctico original se conserva debajo, con su atribución. Este encabezado describe las aportaciones del proyecto individual.
+
+## Documentación y diseños del proyecto individual
+
+**[Leer la investigación, arquitectura, tres mejoras y pruebas](docs/ENTREGA_INDIVIDUAL.md)**
+
+| Fase | Entregable |
+|---|---|
+| Investigación | [Planteamiento, objetivos y tecnologías](docs/ENTREGA_INDIVIDUAL.md#1-investigación-y-planteamiento) |
+| Arquitectura | [Diagrama de componentes y flujo de caché](docs/ENTREGA_INDIVIDUAL.md#2-arquitectura-de-la-solución) |
+| Boceto | [Sketch original](docs/diseno/01_boceto.svg) |
+| Wireframe | [Esquema estructural](docs/diseno/02_wireframe.svg) |
+| Mockup | [Maquetación visual con Material 3](docs/diseno/03_mockup.svg) |
+| Implementación | [Código Java y XML](app/src/main/) |
+| Capturas reales | **Pendiente:** subir evidencias del emulador a `docs/evidencias/` |
+| Material You | **Pendiente:** capturas comparativas de dos paletas |
+
+### Tres mejoras sobre la práctica base
+
+1. **Diseño de interfaz:** se reorganizó la pantalla principal con cabecera, tarjetas, búsqueda, exploración y estado de la Pokédex. Se conservan Material 3 y color dinámico si está disponible en el dispositivo.
+2. **Filtrado:** dos nuevos selectores permiten combinar **generación (1–9)** y **tipo**, actualizando el Spinner de Pokémon sin volver a consultar WikiDex por cada cambio.
+3. **Caché y actualización:** `PokedexCache.java` guarda la lista nacional en JSON con `AtomicFile`. Permite consultar nombre, número y tipos sin conexión, muestra la fecha de actualización, vuelve a consultar tras 24 h si hay conexión y admite actualización manual.
+
+### Pruebas manuales realizadas
+
+- En el emulador **Pixel 4** se ejecutó la aplicación.
+- Se observó el filtro **Kanto + Agua = 32 de 1025 Pokémon**.
+- Se abrió la ficha de Charmander, con tipo Fuego, imagen y descripción.
+- Sin conexión se consultó Poliwhirl: nombre, número y tipo Agua.
+- Con conexión recuperada se consultó Tentacruel con imagen y descripción.
+- El estado mostró una fecha de actualización después de la recarga manual.
+
+> **Alcance de la caché:** imágenes y descripciones de la ficha requieren Internet; solamente la lista (nombre, número y tipos) se conserva localmente.
+
+### Ejecutar
+
+```bash
+git clone https://github.com/giovas128-2/Pokedex-Evolution.git
+```
+
+Abre el proyecto en Android Studio, sincroniza Gradle y ejecútalo en un emulador o dispositivo compatible. Se adaptó AGP a **9.3.0** para la instalación utilizada. No subas `local.properties`, carpetas `build/`, `.gradle/` ni `.idea/`.
+
+---
+
+## Material de referencia del profesor (conservado)
+
+El contenido siguiente corresponde al README de la práctica original y se incluye como referencia técnica. No debe confundirse con la documentación individual de las tres mejoras.
+
+---
+
 # Práctica 7 · Spinner con Material Design 3 y Material You: Pokédex con datos de WikiDex (Java)
 
 > **Asignatura:** Diseño y Desarrollo de Interfaces Móviles · **Carrera:** Ingeniería en Sistemas Computacionales  
